@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Output
+resultado_ocr_etiquetas.xlsx
+
+# Images (não versionamos as fotos das etiquetas)
+fotos_etiquetas/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PaddleOCR model cache
+~/.paddleocr/

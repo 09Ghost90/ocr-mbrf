@@ -1,0 +1,6 @@
+paddleocr
+opencv-python
+pillow
+pandas
+python-dateutil
+openpyxl
