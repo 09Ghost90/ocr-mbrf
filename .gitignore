@@ -16,8 +16,9 @@ env/
 # Output
 resultado_ocr_etiquetas.xlsx
 
-# Images (não versionamos as fotos das etiquetas)
-fotos_etiquetas/
+# Images (não versionamos as fotos das etiquetas, apenas a pasta)
+fotos_etiquetas/*
+!fotos_etiquetas/.gitkeep
 
 # OS
 .DS_Store
